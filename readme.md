@@ -8,4 +8,4 @@ perubahan pada file `data.txt`.
 ## Anggota Kelompok
 
 - Azzahra
-- Nama Anggota 2 
+- Melita
